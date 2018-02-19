@@ -1,5 +1,19 @@
 The following description documents the style guide recommended for GitHub Commit Messages, Pull Requests, Branches, etc that are to be followed when contributing to the Milo IDE. This guide is based on Udacity's [GitHub Style Guide](https://udacity.github.io/git-styleguide/)
 
+## Branches and Workflow
+We are following the [GitFlow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) by Atlassian as our main workflow. Some guidelines regarding branches and the workflow specific to Milo:
+* Contributions to `develop` and `master` branches need to be reviewed before they are accepted.
+* Branch names that are pushed to GitHub during development should be hyphenated. Eg: `my-feature-branch`
+* Apart from `develop` and `master`other branches should only be temporary while development is in progress and must eventually be deleted after being merged with develop or master. 
+* In case a branch contains a long term set of features that may not be merged with develop it must be prefixed with `experimental-`
+* Branch names must additionally follow the following suffix conventions where the branch-name is suffixed with the following to denote special meaning:
+   * `-update` for updates to existing features
+   * `-merge` for a merge branch of multiple feature branches when they are being tested before finally merging with `develop` or `master`
+   * `-fix` for bug fixes to existing features
+   * `-integration` for use when new functionality/tools/features are being integrated with existing code
+   * `-backup` for temporary use when testing updates to develop
+   * `-release` for release branches
+
 ## Commit Messages
 
 ### Message Structure
@@ -22,7 +36,7 @@ docs: changes to documentation
 style: formatting, missing semi colons, etc; no code change
 refac: refactoring production code
 test: adding tests, refactoring test; no production code change
-chore: updating build tasks, package manager configs, etc; no production code change
+devops: updating build tasks, package manager changes,updates to configs, etc; no production code change
 ```
 ### The Subject
 
