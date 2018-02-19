@@ -1,6 +1,5 @@
 # Milo Server Style Guide
 
-***
 Contributors should ideally conform to these style guides:
 
 * [GitHub Style Guide](https://github.com/4and4/MiloServer/wiki/Github-Style-Guide)
