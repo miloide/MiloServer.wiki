@@ -1,1 +1,1 @@
-The Milo Project 2018
+Copyleft The Milo Project 2018
