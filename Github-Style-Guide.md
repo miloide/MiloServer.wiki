@@ -37,6 +37,7 @@ style: formatting, missing semi colons, etc; no code change
 refac: refactoring production code
 test: adding tests, refactoring test; no production code change
 devops: updating build tasks, package manager changes,updates to configs, etc; no production code change
+wip: Work in progress - for commits that are not complete but need to be checked in
 ```
 ### The Subject
 
